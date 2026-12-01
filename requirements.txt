@@ -27,7 +27,7 @@ types-requests>=2.28.0
 openpyxl>=3.1.0
 
 # TOML reader for the Settings page (stdlib tomllib from Python 3.11)
-tomli>=2.0.0; python_version < "3.11"
+tomli>=2.5.0; python_version < "3.11"
 
 # HTTP requests (used by NIST WebBook integration)
 requests>=2.28.0
